@@ -2,4 +2,5 @@
 
 ## Plattformen
 
+* [Strava API](https://developers.strava.com/)
 * [Smashrun API](https://api.smashrun.com/) - eventuell eine Alternative zu Garmin
