@@ -13,3 +13,4 @@
 ## Leistungsanalyse
 
 * [Coaching with WKO Testing Protocols for Runners](https://www.youtube.com/watch?v=CTWjEtEK7WY)
+* [Stravistix – Elevate](https://the5krunner.com/2019/04/04/strava-deeper-analysis-elevate/) - Deeper Analysis with Elevate for Strava aka Stravistix
