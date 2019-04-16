@@ -1,0 +1,1 @@
+* Zum Namen: [Enkrateia auf Wikipedia](https://github.com/3schweinehunde/enkrateia)
