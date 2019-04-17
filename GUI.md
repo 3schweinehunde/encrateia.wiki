@@ -1,0 +1,9 @@
+Walkthrough
+
+3 Seiten: (1)Trainingsliste - (2)Belastungssteuerung - (3)Intevallvergleich
+
+1.1. Ich öffne die App und sehe eine Liste der Läufe der letzten 7 Tage. Der einzelne Eintrag pro Lauf enthält die laufende jährliche Nummer, die Art des Trainings aus der Trainingsplanung, Distanz, Zeit, Avg Pace, Avg Power, TSS.
+
+1.2. Oben in der Übersicht wird die aktuelle CTL, ATL, TSB und FTP angezeigt (evtl Ramp Rate).
+
+1.3. Ein Tap auf ein Training lässt den Lauf 'expanden' und zeigt die laps des Trainings an. Bei Bedarf kann zwischen allen Laps und Belastungs-Laps eines Intervalltrainings gefiltert werden. 
