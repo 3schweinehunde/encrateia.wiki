@@ -2,4 +2,4 @@
 
 * [[Initial Plan]]
 
-* [[Walk through]]
+* [[GUI]]
