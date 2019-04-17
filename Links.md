@@ -15,3 +15,4 @@
 * [Coaching with WKO Testing Protocols for Runners](https://www.youtube.com/watch?v=CTWjEtEK7WY)
 * [Stravistix – Elevate](https://the5krunner.com/2019/04/04/strava-deeper-analysis-elevate/) - Deeper Analysis with Elevate for Strava aka Stravistix
 * [Videos](https://vimeo.com/user3992403) zu [Golden Cheetah](https://www.goldencheetah.org/)
+* [ATL|CTL|TSB](https://ianbarrington.com/2007/03/02/atl-ctl-tsb-explained/)
