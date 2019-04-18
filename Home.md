@@ -3,3 +3,5 @@
 * [[Initial Plan]]
 
 * [[GUI]]
+
+* [[Algorithmen]]
