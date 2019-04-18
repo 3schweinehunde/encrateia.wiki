@@ -2,6 +2,6 @@
 
 * [[Initial Plan]]
 
-* [[GUI]]
+* [[User Walkthrough]]
 
 * [[Algorithmen]]
