@@ -17,3 +17,4 @@
 * [Videos](https://vimeo.com/user3992403) zu [Golden Cheetah](https://www.goldencheetah.org/)
 * [TSS](https://www.trainingpeaks.com/blog/estimating-training-stress-score-tss/)
 * [ATL|CTL|TSB](https://ianbarrington.com/2007/03/02/atl-ctl-tsb-explained/)
+* Wettkampfprognose plus Laufeffizienz RE (https://raincastle.blog/?p=652)
