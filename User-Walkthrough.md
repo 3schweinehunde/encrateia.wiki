@@ -4,7 +4,7 @@
 
 ***
 
-1.1. Ich öffne die App und sehe eine Liste der Läufe der letzten 7 Tage. Der einzelne Eintrag pro Lauf enthält die laufende jährliche Nummer, die Art des Trainings aus der Trainingsplanung (INT, REP, GA1, rec..), Distanz, Zeit, Avg Pace, Avg Power, TSS.
+1.1. Ich öffne die App und sehe eine Liste der Läufe der letzten 7 Tage (evtl ist die Zeitrange einstellbar). Der einzelne Eintrag pro Lauf enthält die laufende jährliche Nummer, die Art des Trainings aus der Trainingsplanung (INT, REP, GA1, rec..), Distanz, Zeit, Avg Pace, Avg Power, TSS.
 
 1.2. Oben, über der Liste, wird in einer Zeile die aktuelle CTL, ATL, TSB und FTP angezeigt (evtl Ramp Rate). FTP am Anfang evtl manuell einzugeben.
 
@@ -14,8 +14,14 @@
 
 ***
 
-2.1 
+2.1 Ein Line-Graph mit der jährlichen Laufleistung in km und/oder TSS ist zu sehen. Im vergleich zum Target und den letzten Jahren (vgl ConnectStats und Smashrun).
+
+2.2 Ein Bar-Graph mit den wöchentlichen TSS ist zu sehen. Evtl einfärbbar je nach Belastungs- und Entlastungswoche.
+
+2.3 Ein Bar-Graph mit den monatlichen km.
+
+2.4 Darstellung (in %, Bar oder Pie-Chart) in welchen PowerZones man in einem Zeitraum trainiert hat. Wochenweise, letzte 90 Tage, letzter Monat, Zyklen, etc.
 
 ***
 
-3.1
+3.1 Ich kann auswählen welche Intervalltrainings ich vergleichen will, zB die 1000er, 400er oder Schwellenläufe. Auflistung nebeneinander in einer Tabelle, die die Belastungsintervalle anzeigt und Parameter wie Avg Power, Avg Pace, RE aufführt und die jeweiligen Averages und Standardabweichungen des gesamten Trainings vergleicht.
