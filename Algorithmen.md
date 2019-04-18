@@ -5,5 +5,7 @@
 * Falls p > als bisheriger Wert bei T=1 Sekunden
 * Zurückblicken bis erstmals Wert kleiner als p. Wenn T Schritte nötig, konnte T Sekunden Leistung gehalten werden. 
 * Vergleich mit Datenpunkt an Stelle T Sekunden.
-  * Falls p größer, wird p in Array in dieser Stelle eingefügt.
-  * Falls p kleiner, wird letzter Wert dupliziert.
+* Falls p größer, wird p in Array in dieser Stelle eingefügt.0
+* Falls p kleiner, Vergleich mit letztem Wert
+* Falls letzter Wert kleiner, wird letzter Wert dupliziert.
+* Falls letzter Wert größer, wird neuer Wert hinten angehängt.
