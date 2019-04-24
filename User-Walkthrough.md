@@ -14,13 +14,13 @@
 
 ***
 
-2.1 Ein Line-Graph mit der jährlichen Laufleistung in km und/oder TSS ist zu sehen. Im vergleich zum Target und den letzten Jahren (vgl ConnectStats und Smashrun).
+2.1 Ein Line-Graph mit der jährlichen Laufleistung in km und/oder TSS ist zu sehen. Im vergleich zum Target und den letzten Jahren (vgl ConnectStats und Smashrun). Vielleicht auch moving 7d TSS/km und 90d TSS/km.
 
-2.2 Ein Bar-Graph mit den wöchentlichen TSS ist zu sehen. Evtl einfärbbar je nach Belastungs- und Entlastungswoche.
+2.2 Ein Bar-Graph mit den wöchentlichen TSS ist zu sehen. Evtl einfärbbar je nach Belastungs- und Entlastungswoche oder >300TSS, >400TSS.
 
 2.3 Ein Bar-Graph mit den monatlichen km.
 
-2.4 Darstellung (in %, Bar oder Pie-Chart) in welchen PowerZones man in einem Zeitraum trainiert hat. Wochenweise, letzte 90 Tage, letzter Monat, Zyklen, etc.
+2.4 Darstellung (in %, Bar oder Pie-Chart) in welchen Power-Zones man in einem Zeitraum trainiert hat. Wochenweise, letzte 90 Tage, letzter Monat, Zyklen, etc.
 
 ***
 
