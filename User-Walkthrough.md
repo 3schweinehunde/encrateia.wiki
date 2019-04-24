@@ -1,6 +1,6 @@
 ## Walkthrough
 
-**3 Seiten: (1)Trainingsliste - (2)Belastungssteuerung - (3)Intervallvergleich**
+**3 Seiten: (1)Trainingsliste - (2)Belastungssteuerung - (3)Intervallvergleich - (4)Improvement**
 
 ***
 
@@ -25,3 +25,6 @@
 ***
 
 3.1 Ich kann auswählen welche Intervalltrainings ich vergleichen will, zB die 1000er, 400er oder Schwellenläufe. Auflistung nebeneinander in einer Tabelle, die die Belastungsintervalle anzeigt und Parameter wie Avg Power, Avg Pace, RE aufführt und die jeweiligen Averages und Standardabweichungen des gesamten Trainings vergleicht.
+
+***
+4.1 needs to be discussed. Welche parameter zeigen eine Formverbesserung an? VO2max, mFTP, EF, RE ?
