@@ -15,7 +15,7 @@
 * [Coaching with WKO Testing Protocols for Runners](https://www.youtube.com/watch?v=CTWjEtEK7WY)
 * [Stravistix – Elevate](https://the5krunner.com/2019/04/04/strava-deeper-analysis-elevate/) - Deeper Analysis with Elevate for Strava aka Stravistix
 * [Videos](https://vimeo.com/user3992403) zu [Golden Cheetah](https://www.goldencheetah.org/)
-* [TSS](https://www.trainingpeaks.com/blog/estimating-training-stress-score-tss/) | [rTSS] (https://www.trainingpeaks.com/blog/running-training-stress-score-rtss-explained/)
+* [TSS](https://www.trainingpeaks.com/blog/estimating-training-stress-score-tss/) | [rTSS](https://www.trainingpeaks.com/blog/running-training-stress-score-rtss-explained/)
 * [ATL|CTL|TSB](https://ianbarrington.com/2007/03/02/atl-ctl-tsb-explained/)
 * Wettkampfprognose plus Laufeffizienz RE (https://raincastle.blog/?p=652)
 * https://fellrnr.com/wiki/Main_Page
