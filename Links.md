@@ -9,6 +9,7 @@
 ## Software Entwicklung
 
 * [Flutter](https://flutter.dev/) - cross platform mobile App Entwicklung
+* [Flutter Video Course](https://www.youtube.com/watch?v=fmPmrJGbb6w&list=PLlxmoA0rQ-Lw6tAs2fGFuXGP13-dWdKsB)
 
 ## Leistungsanalyse
 
