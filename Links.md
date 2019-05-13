@@ -12,6 +12,7 @@
 * [Flutter Video Course](https://www.youtube.com/watch?v=fmPmrJGbb6w&list=PLlxmoA0rQ-Lw6tAs2fGFuXGP13-dWdKsB)
 * [Dart](https://www.dartlang.org/)
 * [Dart Video Course](https://www.youtube.com/watch?v=5rtujDjt50I&list=PLlxmoA0rQ-LyHW9voBdNo4gEEIh0SjG-q)
+* Fit Specification: [SDK](https://www.thisisant.com/resources/fit/)
 
 ## Leistungsanalyse
 
