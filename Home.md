@@ -5,5 +5,3 @@ This wiki has been migrated to our [Gitlab Instance](https://gitlab.informatom.c
 * [[Initial Plan]]
 
 * [[User Walkthrough]]
-
-* [[Algorithmen]]
