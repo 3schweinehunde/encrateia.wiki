@@ -7,7 +7,3 @@ This wiki has been migrated to our [Gitlab Instance](https://gitlab.informatom.c
 * [[User Walkthrough]]
 
 * [[Algorithmen]]
-
-* [[.fit - missing specification]]
-
-* [[Icons]]
